@@ -97,7 +97,6 @@ Jautājumi:
 3. Kāpēc `Roi` izgriešana deva tik lielu pieaugumu?
 4. Kāpēc ar *accuracy* vien nepietiek? Kura klase tev ir vājākā pēc F1?
 5. Kāpēc modelis kļūdās ar ~100 % pārliecību? Ko tas saka par softmax?
-6. Kā `error_reason` nosaka, ka attēls ir „izplūdis”? Kāpēc Laplasa operatora dispersija?
 
 ### Daniels
 
@@ -294,7 +293,6 @@ Jautājumi:
 2. Kāpēc treniņu un validāciju nedrīkst dalīt nejauši pa attēliem?
 3. Kāpēc ar *accuracy* vien nepietiek? Kura klase tev ir vājākā pēc F1?
 4. Kurā epohā bāzes modelim sākās pārmācīšanās, un pēc kā to redzi līknēs?
-5. Ko notiek ar tavu README, ja palaid `evaluate.py` vēlreiz?
 
 ### Enia
 
