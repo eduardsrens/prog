@@ -2,28 +2,28 @@
 
 ## Iesniegtie darbi
 
-Atjaunots 2026-12-11. Skaitlis — darba vērtējums punktos, **X** — iesniegts, vēl nav novērtēts,
-**–** — nav iesniegts. **Kopā** — visu novērtēto darbu punktu summa.
-Par ko atņemti punkti un jautājumi aizstāvēšanai ir sadaļā [Vērtējumi](#vērtējumi) faila beigās.
+Atjaunots 2026-12-12. Skaitlis — darba vērtējums punktos, **X** — iesniegts, vēl nav novērtēts,
+**–** — nav iesniegts, tukšs lauks — darbs vēl nav uzdots. **Kopā** — visu novērtēto darbu punktu summa.
+Jautājumi aizstāvēšanai un piezīmes ir sadaļā [Vērtējumi](#vērtējumi) faila beigās.
 
 | Students | Game of Life | Labirints | Tic-Tac-Toe | Blackjack | IMDB | Ceļa zīmes | Čūska | Kopā |
 |---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| [Arturs](#arturs) | X | 1,0 | 1,0 | 1,0 | 1,0 | 1,0 | X | **5,0** |
-| [Daniels](#daniels) | X | 1,0 | 1,0 | 1,0 | 1,0 | 0,6 | X | **4,6** |
+| [Arturs](#arturs) | X | 1,0 | 1,0 | 1,0 | 1,0 | 1,0 | 1,0 | **6,0** |
+| [Daniels](#daniels) | X | 1,0 | 1,0 | 1,0 | 1,0 | 0,6 | 0,8 | **5,4** |
 | [Darja](#darja) | X | 0,9 | 0,8 | 1,0 | 0,8 | – | – | **3,5** |
 | [Eduards](#eduards) | X | 1,0 | 0,9 | 1,0 | 1,0 | 1,0 | – | **4,9** |
 | [Emīls](#emīls) | X | 0,7 | 1,0 | 1,0 | 1,0 | 0,9 | – | **4,6** |
 | [Enia](#enia) | – | 0,9 | – | – | – | – | – | **0,9** |
 | [Enrijs](#enrijs) | X | 0,7 | 0,9 | 1,0 | 0,9 | – | – | **3,5** |
-| [Ervīns](#ervīns) | – | 0,8 | 0,9 | 1,0 | – | – | X | **2,7** |
-| [Gundars](#gundars) | – | 1,0 | 0,9 | 1,0 | 0,9 | 1,0 | X | **4,8** |
-| [Kristers](#kristers) | X | 0,6 | 0,9 | 1,0 | 1,0 | 1,0 | X | **4,5** |
-| [Martins](#martins) | X | 1,0 | 1,0 | 1,0 | 0,9 | 1,0 | X | **4,9** |
-| [Nikita](#nikita) | – | 0,8 | 1,0 | 1,0 | 1,0 | 0,9 | X | **4,7** |
-| [Pauls](#pauls) | – | 0,7 | 1,0 | 1,0 | 0,8 | 0,8 | X | **4,3** |
-| [Pēteris](#pēteris) | X | 0,7 | 0,9 | 1,0 | 0,9 | 1,0 | X | **4,5** |
+| [Ervīns](#ervīns) | – | 0,8 | 0,9 | 1,0 | – | – | 0,9 | **3,6** |
+| [Gundars](#gundars) | – | 1,0 | 0,9 | 1,0 | 0,9 | 1,0 | 1,0 | **5,8** |
+| [Kristers](#kristers) | X | 0,6 | 0,9 | 1,0 | 1,0 | 1,0 | 1,0 | **5,5** |
+| [Martins](#martins) | X | 1,0 | 1,0 | 1,0 | 0,9 | 1,0 | 1,0 | **5,9** |
+| [Nikita](#nikita) | – | 0,8 | 1,0 | 1,0 | 1,0 | 0,9 | 1,0 | **5,7** |
+| [Pauls](#pauls) | – | 0,7 | 1,0 | 1,0 | 0,8 | 0,8 | 0,7 | **5,0** |
+| [Pēteris](#pēteris) | X | 0,7 | 0,9 | 1,0 | 0,9 | 1,0 | 1,0 | **5,5** |
 | [Sabīne](#sabīne) | – | 0,7 | 1,0 | 1,0 | – | – | – | **2,7** |
-| [Valters](#valters) | X | 0,7 | 1,0 | 1,0 | 1,0 | 1,0 | X | **4,7** |
+| [Valters](#valters) | X | 0,7 | 1,0 | 1,0 | 1,0 | 1,0 | 1,0 | **5,7** |
 | [Žanete](#žanete) | – | 0,8 | – | – | – | – | – | **0,8** |
 
 Ja tavs darbs ir gatavs, bet tabulā nav atzīmēts, iesūti to ar Pull Request.
@@ -37,6 +37,54 @@ Ja tavs darbs ir gatavs, bet tabulā nav atzīmēts, iesūti to ar Pull Request.
 - **IMDB** — modelis, kas pēc filmas atsauksmes teksta nosaka, vai tā ir pozitīva vai negatīva. [Noteikumi](imdb/RULES.md) · [Apraksts](imdb/README.md)
 - **Ceļa zīmes** — neironu tīkls, kas attēlā atpazīst vienu no 43 ceļa zīmju klasēm. [Noteikumi](signs/RULES.md) · [Apraksts](signs/README.md)
 - **Čūska** — čūska, kas spēlē pati un mācās no atalgojuma (Q-learning) kartēs ar sienām. [Noteikumi](snake/RULES.md) · [Apraksts](snake/README.md)
+
+## Kā iesniegt darbu
+
+Strādā tikai savā mapē `<uzdevums>/<vārds_uzvārds>/` (prasības ir uzdevuma `RULES.md`). Pirms katra darba sava fork
+GitHub lapā nospied **Sync fork → Update branch** un VS Code **Source Control** nospied zilo pogu **Sync Changes**
+(vai terminālī ieraksti `git pull`).
+
+1. VS Code kreisajā malā atver **Source Control** (Ctrl+Shift+G).
+2. Pie saviem failiem nospied **+** (*Stage Changes*). Citu mapju un kopīgo failu izmaiņas nepievieno.
+3. Augšā ieraksti īsu aprakstu, piemēram, „Tic-Tac-Toe bots”, un nospied **Commit**.
+4. Nospied zilo pogu **Sync Changes**. Darbs nonāk tavā fork GitHub.
+5. Sava fork GitHub lapā nospied **Contribute → Open pull request → Create pull request**.
+
+Pirmo PR pasniedzējs pārbauda ar roku, nākamos sapludina automātiski, ja tiem nav konfliktu. Labojumus iesniedz tāpat:
+commit un **Sync Changes**. Ja PR vēl nav sapludināts, tas papildinās pats, citādi atver jaunu PR.
+Kopīgos failus (`README.md`, `RULES.md`, turnīra programmas, `.gitignore`) nemaini, un datus vai uztrenētus svarus
+repozitorijā neliec. Ja **Sync fork** ziņo par konfliktu un tavs darbs jau ir oficiālajā repozitorijā, izvēlies
+**Discard commits**.
+
+## Jaunākā versija citā datorā
+
+Ja strādā vairākos datoros, pirms darba otrā datorā ielādē jaunāko versiju no GitHub:
+
+```
+git fetch origin
+git reset --hard origin/main
+git clean -fd
+```
+
+Pēc šīm komandām mape būs tieši tāda pati kā `origin/main` GitHub.
+
+**Uzmanību, šīs komandas neatgriezeniski izdzēš lokālās izmaiņas:**
+
+- `git reset --hard` izdzēš visas nesaglabātās (ne-commit) izmaiņas failos, kas jau ir repozitorijā.
+- `git reset --hard` izdzēš arī lokālos commit, kas nav aizsūtīti ar `git push`.
+- `git clean -fd` izdzēš jaunus failus un mapes, kas vēl nav pievienoti ar `git add`, piemēram, tikko izveidotu `bot.py`.
+- Faili, kas minēti `.gitignore` (dati mapē `data/`, `*.csv`, uztrenētie svari `*.pt` un `*.keras`, `.venv/`), paliek, jo `git clean` bez `-x` tos neaiztiek.
+
+Pirms palaišanas pārbaudi, vai nekas netiks pazaudēts:
+
+```
+git status                  # nesaglabātās izmaiņas un jaunie faili
+git log origin/main..HEAD   # lokālie commit, kas nav GitHub
+git clean -nd               # ko izdzēstu git clean (neko nedzēš)
+```
+
+Ja kaut ko gribi paturēt, pirms aiziešanas no pirmā datora izpildi `git add`, `git commit` un `git push`,
+vai arī noglabā izmaiņas ar `git stash -u` un vēlāk atjauno ar `git stash pop`.
 
 <!-- vertejumi:sakums -->
 
@@ -98,6 +146,16 @@ Jautājumi:
 4. Kāpēc ar *accuracy* vien nepietiek? Kura klase tev ir vājākā pēc F1?
 5. Kāpēc modelis kļūdās ar ~100 % pārliecību? Ko tas saka par softmax?
 
+**Čūska: 1,0**
+
+Jautājumi:
+
+1. Ko nozīmē katrs loceklis Q atjaunošanas formulā?
+2. Tava strupceļa pazīme saskaita brīvās šūnas. Kāpēc tā nav ceļa meklēšana?
+3. Kāpēc atalgojums par tuvošanos ābolam (E6) rezultātu pasliktināja?
+4. Kāpēc ilgāks treniņš (E7) deva lielāko pieaugumu?
+5. Kāpēc Q tabula nederētu, ja stāvoklis būtu viss laukums?
+
 ### Daniels
 
 **Labirints: 1,0**
@@ -148,6 +206,14 @@ Jautājumi:
 2. Kāpēc treniņu un validāciju nedrīkst dalīt nejauši pa attēliem?
 3. Kāpēc ar *accuracy* vien nepietiek? Kura klase tev ir vājākā pēc F1?
 4. Kāpēc klašu svari rezultātu pasliktināja (93,69 % pret 95,68 %)?
+
+**Čūska: 0,8**
+
+Jautājumi:
+
+1. Ko nozīmē katrs loceklis Q atjaunošanas formulā?
+2. Kāpēc paplašinātās pazīmes (divu soļu briesmas, ābola attālums) rezultātu pasliktināja?
+3. Atskaitē visās kartēs visi 20 nāves iemesli ir „siena”. Kā tu nosaki iemeslu? Vai čūska nekad neriņķo un neietriecas sevī?
 
 ### Darja
 
@@ -380,6 +446,15 @@ Jautājumi:
 4. Kāpēc mīkstu 18 pret 9 ņem kārti?
 5. Kā pārbaudīji, ka bots nekad neatgriež neatļautu likmi?
 
+**Čūska: 0,9**
+
+Jautājumi:
+
+1. Ko nozīmē katrs loceklis Q atjaunošanas formulā?
+2. Tava strupceļa pazīme saskaita brīvās šūnas. Kāpēc tā nav ceļa meklēšana?
+3. Kāpēc katrai kartei ir sava Q tabula? Kas notiks kartē, kuru aģents nepazīst?
+4. Kāpēc E2 (ε samazināšana) bija sliktāks par bāzi (8,6 pret 14,0)?
+
 ### Gundars
 
 **Labirints: 1,0**
@@ -432,6 +507,16 @@ Jautājumi:
 4. Kāpēc modelis kļūdās ar ~100 % pārliecību? Ko tas saka par softmax?
 5. Kāpēc augmentācija validācijā deva tikai +0,01 p. p.? Vai tā tomēr ir vajadzīga?
 
+**Čūska: 1,0**
+
+Jautājumi:
+
+1. Ko nozīmē katrs loceklis Q atjaunošanas formulā?
+2. Tava strupceļa pazīme saskaita brīvās šūnas. Kāpēc tā nav ceļa meklēšana?
+3. Savā kartē bāzes aģents (12,5) ir labāks par labāko (6,7). Kāpēc?
+4. Kāpēc ε samazināšana šeit pasliktināja rezultātu?
+5. Kāpēc Q tabula nederētu, ja stāvoklis būtu viss laukums?
+
 ### Kristers
 
 **Labirints: 0,6**
@@ -482,6 +567,16 @@ Jautājumi:
 3. Kāpēc `Roi` izgriešana deva tik lielu pieaugumu?
 4. Kāpēc ar *accuracy* vien nepietiek? Kura klase tev ir vājākā pēc F1?
 5. Kāpēc izvēlējies 4. versiju, nevis 6. ar augmentāciju un klašu svariem?
+
+**Čūska: 1,0**
+
+Jautājumi:
+
+1. Ko nozīmē katrs loceklis Q atjaunošanas formulā?
+2. Kāpēc bāzes aģents kartēs ar sienām spēlē sliktāk?
+3. Kāpēc savas pazīmes, trenējot tikai karte_1, pasliktināja rezultātu kartēs ar sienām?
+4. Kāpēc labāko izvēlējies pēc sēklām 200–219, lai gan turnīra sēklās atalgojuma palīgs būtu labāks?
+5. Kāpēc Q tabula nederētu, ja stāvoklis būtu viss laukums?
 
 ### Martins
 
@@ -535,6 +630,15 @@ Jautājumi:
 4. Kāpēc ar *accuracy* vien nepietiek? Kura klase tev ir vājākā pēc F1?
 5. Kāpēc Dropout pēc BatchNorm validācijā neko nedeva (98,01 → 97,97 %)?
 
+**Čūska: 1,0**
+
+Jautājumi:
+
+1. Ko nozīmē katrs loceklis Q atjaunošanas formulā?
+2. Kāpēc bāzes aģents kartēs ar sienām spēlē sliktāk?
+3. Kāpēc E4 (attālums līdz šķēršļiem un izejas) bija sliktāks par E3?
+4. Kā aprēķina pazīmi „aizšķērsots ābols”? Kāpēc tā palīdz kartēs ar sienām?
+
 ### Nikita
 
 **Labirints: 0,8**
@@ -586,6 +690,16 @@ Jautājumi:
 3. Kāpēc ar *accuracy* vien nepietiek? Kura klase tev ir vājākā pēc F1?
 4. Kāpēc modelis kļūdās ar ~100 % pārliecību? Ko tas saka par softmax?
 5. Kāpēc „Gājēji” ir vājākā klase (F1 60 %)?
+
+**Čūska: 1,0**
+
+Jautājumi:
+
+1. Ko nozīmē katrs loceklis Q atjaunošanas formulā?
+2. Kā strādā izsalkuma pazīme? Kāpēc tā mazina riņķošanu, un kāpēc stāvoklis vairs nav tikai pašreizējais laukums?
+3. Tava strupceļa pazīme saskaita brīvās šūnas. Kāpēc tā nav ceļa meklēšana?
+4. Kāpēc iesniegtā tabula trenēta ar `--fast`? Ko dotu pilnais treniņš?
+5. Kāpēc Q tabula nederētu, ja stāvoklis būtu viss laukums?
 
 ### Pauls
 
@@ -639,6 +753,15 @@ Jautājumi:
 4. Kāpēc augmentācijā nelieto spoguļošanu?
 5. Kāpēc visi trīs eksperimenti deva gandrīz vienu un to pašu (98,9–99,0 %)? Kas bija bāzes modelī?
 
+**Čūska: 0,7**
+
+Jautājumi:
+
+1. Ko nozīmē katrs loceklis Q atjaunošanas formulā?
+2. Kas notiek, ja ε visu laiku ir 0? Ja tas visu laiku ir 1?
+3. Kāpēc bāzes aģents kartēs ar sienām spēlē sliktāk?
+4. Turnīrā tavs aģents apēd vidēji 1,1 ābolu, README raksta 2,9. Kāpēc atšķiras? Kāpēc 78 no 80 spēlēm beidzas ar „aprite”?
+
 ### Pēteris
 
 **Labirints: 0,7**
@@ -689,6 +812,16 @@ Jautājumi:
 3. Kāpēc ar *accuracy* vien nepietiek? Kura klase tev ir vājākā pēc F1?
 4. Kāpēc modelis kļūdās ar ~100 % pārliecību? Ko tas saka par softmax?
 5. Kāpēc „Galvenais ceļš” tiek jaukts ar „Visu ierobežojumu beigas” (37×)?
+
+**Čūska: 1,0**
+
+Jautājumi:
+
+1. Ko nozīmē katrs loceklis Q atjaunošanas formulā?
+2. Tava strupceļa pazīme saskaita brīvās šūnas. Kāpēc tā nav ceļa meklēšana?
+3. Kāpēc „aizšķērsots ābols” palīdz tikai ar ilgu treniņu (E6 pret E11)?
+4. Kas ir kontrolpunkti (agrā apstāšanās)? Kāpēc tiem ir savas sēklas 500–509?
+5. Kāpēc Q tabula nederētu, ja stāvoklis būtu viss laukums?
 
 ### Sabīne
 
@@ -773,6 +906,16 @@ Jautājumi:
 3. Kāpēc ar *accuracy* vien nepietiek? Kura klase tev ir vājākā pēc F1?
 4. Kāpēc 48×48 palīdzēja? Kas notiek ar parametru skaitu un treniņa laiku?
 5. Kāpēc 7. eksperimentu veidoji uz 5., nevis 6. bāzes?
+
+**Čūska: 1,0**
+
+Jautājumi:
+
+1. Ko nozīmē katrs loceklis Q atjaunošanas formulā?
+2. Kāpēc tev pietiek ar 9 pazīmēm, un kāpēc papildu pazīmes rezultātu pasliktināja?
+3. Kā strādā labākās kopijas paturēšana (E7)? Kāpēc validācijas spēles nedrīkst būt turnīra spēles?
+4. Tava strupceļa pazīme saskaita brīvās šūnas. Kāpēc tā nav ceļa meklēšana?
+5. Kāpēc Q tabula nederētu, ja stāvoklis būtu viss laukums?
 
 ### Žanete
 
