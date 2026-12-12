@@ -8,22 +8,22 @@ Par ko atņemti punkti un jautājumi aizstāvēšanai ir sadaļā [Vērtējumi](
 
 | Students | Game of Life | Labirints | Tic-Tac-Toe | Blackjack | IMDB | Ceļa zīmes | Čūska | Kopā |
 |---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| [Arturs](#arturs) | X | 1,0 | 1,0 | 1,0 | 1,0 | X | X | **4,0** |
-| [Daniels](#daniels) | X | 1,0 | 1,0 | 1,0 | 1,0 | X | X | **4,0** |
+| [Arturs](#arturs) | X | 1,0 | 1,0 | 1,0 | 1,0 | 1,0 | X | **5,0** |
+| [Daniels](#daniels) | X | 1,0 | 1,0 | 1,0 | 1,0 | 0,6 | X | **4,6** |
 | [Darja](#darja) | X | 0,9 | 0,8 | 1,0 | 0,8 | – | – | **3,5** |
-| [Eduards](#eduards) | X | 1,0 | 0,9 | 1,0 | 1,0 | X | – | **3,9** |
-| [Emīls](#emīls) | X | 0,7 | 1,0 | 1,0 | 1,0 | – | – | **3,7** |
+| [Eduards](#eduards) | X | 1,0 | 0,9 | 1,0 | 1,0 | 1,0 | – | **4,9** |
+| [Emīls](#emīls) | X | 0,7 | 1,0 | 1,0 | 1,0 | 0,9 | – | **4,6** |
 | [Enia](#enia) | – | 0,9 | – | – | – | – | – | **0,9** |
 | [Enrijs](#enrijs) | X | 0,7 | 0,9 | 1,0 | 0,9 | – | – | **3,5** |
 | [Ervīns](#ervīns) | – | 0,8 | 0,9 | 1,0 | – | – | X | **2,7** |
-| [Gundars](#gundars) | – | 1,0 | 0,9 | 1,0 | 0,9 | X | X | **3,8** |
-| [Kristers](#kristers) | X | 0,6 | 0,9 | 1,0 | 1,0 | X | X | **3,5** |
-| [Martins](#martins) | X | 1,0 | 1,0 | 1,0 | 0,9 | X | X | **3,9** |
-| [Nikita](#nikita) | – | 0,8 | 1,0 | 1,0 | 1,0 | X | X | **3,8** |
-| [Pauls](#pauls) | – | 0,7 | 1,0 | 1,0 | 0,8 | – | X | **3,5** |
-| [Pēteris](#pēteris) | X | 0,7 | 0,9 | 1,0 | 0,9 | X | X | **3,5** |
+| [Gundars](#gundars) | – | 1,0 | 0,9 | 1,0 | 0,9 | 1,0 | X | **4,8** |
+| [Kristers](#kristers) | X | 0,6 | 0,9 | 1,0 | 1,0 | 1,0 | X | **4,5** |
+| [Martins](#martins) | X | 1,0 | 1,0 | 1,0 | 0,9 | 1,0 | X | **4,9** |
+| [Nikita](#nikita) | – | 0,8 | 1,0 | 1,0 | 1,0 | 0,9 | X | **4,7** |
+| [Pauls](#pauls) | – | 0,7 | 1,0 | 1,0 | 0,8 | 0,8 | X | **4,3** |
+| [Pēteris](#pēteris) | X | 0,7 | 0,9 | 1,0 | 0,9 | 1,0 | X | **4,5** |
 | [Sabīne](#sabīne) | – | 0,7 | 1,0 | 1,0 | – | – | – | **2,7** |
-| [Valters](#valters) | X | 0,7 | 1,0 | 1,0 | 1,0 | X | X | **3,7** |
+| [Valters](#valters) | X | 0,7 | 1,0 | 1,0 | 1,0 | 1,0 | X | **4,7** |
 | [Žanete](#žanete) | – | 0,8 | – | – | – | – | – | **0,8** |
 
 Ja tavs darbs ir gatavs, bet tabulā nav atzīmēts, iesūti to ar Pull Request.
@@ -43,8 +43,8 @@ Ja tavs darbs ir gatavs, bet tabulā nav atzīmēts, iesūti to ar Pull Request.
 ## Vērtējumi
 
 Novērtētajiem darbiem tabulā X vietā ir punkti. Iesniegts darbs dod 0,5 punktus, un vēl 0,1 par katru izpildīto
-kritēriju (kritēriji ir zemāk). Ja punkti nav pilni, pie darba ir norādīts, par ko atņemts: to var izlabot un
-iesūtīt ar Pull Request. Uz jautājumiem jāspēj atbildēt aizstāvēšanā, izskaidrojot savu darbu.
+kritēriju (kritēriji ir zemāk). Visas prasības ir katra darba `RULES.md`. Uz jautājumiem jāspēj atbildēt
+aizstāvēšanā, izskaidrojot savu darbu.
 
 ### Arturs
 
@@ -88,6 +88,17 @@ Jautājumi:
 4. Izvēlies vienu no 3 kļūdām un paskaidro, kāpēc modelis kļūdījās.
 5. Ko rāda garuma analīze?
 
+**Ceļa zīmes: 1,0**
+
+Jautājumi:
+
+1. Ko dara konvolūcijas slānis? Ko redzi savās *feature maps*?
+2. Kurā epohā bāzes modelim sākās pārmācīšanās, un pēc kā to redzi līknēs?
+3. Kāpēc `Roi` izgriešana deva tik lielu pieaugumu?
+4. Kāpēc ar *accuracy* vien nepietiek? Kura klase tev ir vājākā pēc F1?
+5. Kāpēc modelis kļūdās ar ~100 % pārliecību? Ko tas saka par softmax?
+6. Kā `error_reason` nosaka, ka attēls ir „izplūdis”? Kāpēc Laplasa operatora dispersija?
+
 ### Daniels
 
 **Labirints: 1,0**
@@ -130,13 +141,18 @@ Jautājumi:
 4. Pārliecinātākās kļūdas ir ar uzslavām pilnas atsauksmes, kas datos atzīmētas kā negatīvas. Ko tas saka par datiem?
 5. Ko atgriež `predict_proba` un kā no tā iegūst pārliecību?
 
+**Ceļa zīmes: 0,6**
+
+Jautājumi:
+
+1. Ko dara konvolūcijas slānis? Ko redzi savās *feature maps*?
+2. Kāpēc treniņu un validāciju nedrīkst dalīt nejauši pa attēliem?
+3. Kāpēc ar *accuracy* vien nepietiek? Kura klase tev ir vājākā pēc F1?
+4. Kāpēc klašu svari rezultātu pasliktināja (93,69 % pret 95,68 %)?
+
 ### Darja
 
 **Labirints: 0,9**
-
-Atņemts:
-
-- L5 Sava karte (−0,1): Savas kartes `.txt` faila nav.
 
 Jautājumi:
 
@@ -147,11 +163,6 @@ Jautājumi:
 5. Uzzīmē savu karti un pievieno to: kāds formāts jāievēro?
 
 **Tic-Tac-Toe: 0,8**
-
-Atņemts:
-
-- T4 Laiks (−0,1): Viens gājiens 1,2–3,8 s.
-- T5 Spēlējams (−0,1): Gājiens ilgst ilgāk par 1 s limitu, tāpēc turnīrā tas būtu tehnisks zaudējums.
 
 Jautājumi:
 
@@ -172,11 +183,6 @@ Jautājumi:
 5. Kā tu pārbaudīji, ka bots strādā?
 
 **IMDB: 0,8**
-
-Atņemts:
-
-- I3 Interaktīvi, 3 kļūdas izskaidrotas (−0,1): Nav interaktīvas ievades: tiek pārbaudīts viens iebūvēts teikums. 3 kļūdas tiek izdrukātas, bet nav izskaidrotas.
-- I5 Palaižams, bez datiem, atskaite (−0,1): Palaižams (43 s), dati nav repozitorijā, bet nav README vai atskaites; grafiki nav iesniegti.
 
 Jautājumi:
 
@@ -199,10 +205,6 @@ Jautājumi:
 5. Ko programma dara ar karti, kurā nav `B`?
 
 **Tic-Tac-Toe: 0,9**
-
-Atņemts:
-
-- T4 Laiks (−0,1): Lielākais laiks 0,68 s (laika budžets kodā 0,68 s); kritērijs ir zem 0,5 s.
 
 Jautājumi:
 
@@ -232,15 +234,19 @@ Jautājumi:
 4. Kļūda #7109: kāpēc vārdu modelis nesaprot ironiju beigās?
 5. Kāpēc `model.joblib` ir `.gitignore`?
 
+**Ceļa zīmes: 1,0**
+
+Jautājumi:
+
+1. Ko dara konvolūcijas slānis? Ko redzi savās *feature maps*?
+2. Kurā epohā bāzes modelim sākās pārmācīšanās, un pēc kā to redzi līknēs?
+3. Kāpēc `Roi` izgriešana deva tik lielu pieaugumu?
+4. Kāpēc modelis kļūdās ar ~100 % pārliecību? Ko tas saka par softmax?
+5. Kāpēc svarus saglabā pēc mazākā validācijas zuduma, bet modeli izvēlas pēc lielākās precizitātes?
+
 ### Emīls
 
 **Labirints: 0,7**
-
-Atņemts:
-
-- L3 Soļi un laiks (−0,1): Tikai soļu skaits, laiku nemēra, algoritmi netiek salīdzināti.
-- L4 Pats atrod kartes (−0,1): Meklē tikai `maze_*.txt` savā mapē.
-- L5 Sava karte (−0,1): Abas kartes ir kopīgo karšu kopijas.
 
 Jautājumi:
 
@@ -280,13 +286,19 @@ Jautājumi:
 4. Paskaidro savu otro kļūdu: kāpēc pozitīva atsauksme saņēma 99 % negatīvu prognozi?
 5. Ko atgriež `predict_proba` un kā no tā iegūst pārliecību?
 
+**Ceļa zīmes: 0,9**
+
+Jautājumi:
+
+1. Ko dara konvolūcijas slānis? Ko redzi savās *feature maps*?
+2. Kāpēc treniņu un validāciju nedrīkst dalīt nejauši pa attēliem?
+3. Kāpēc ar *accuracy* vien nepietiek? Kura klase tev ir vājākā pēc F1?
+4. Kurā epohā bāzes modelim sākās pārmācīšanās, un pēc kā to redzi līknēs?
+5. Ko notiek ar tavu README, ja palaid `evaluate.py` vēlreiz?
+
 ### Enia
 
 **Labirints: 0,9**
-
-Atņemts:
-
-- L5 Sava karte (−0,1): `karte.txt` ir kopīgās `maze_15x25.txt` kopija.
 
 Jautājumi:
 
@@ -300,12 +312,6 @@ Jautājumi:
 
 **Labirints: 0,7**
 
-Atņemts:
-
-- L3 Soļi un laiks (−0,1): Tikai viens algoritms (BFS); rāda soļus un iešanas laiku, bet nesalīdzina algoritmus vai kartes.
-- L4 Pats atrod kartes (−0,1): Meklē tikai `maze_*.txt` savā mapē un neeksistējošā `#uzdevumi/maze`; kursa biedru kartes neatrod.
-- L5 Sava karte (−0,1): Savas kartes faila nav; iebūvētais labirints ir kopīgā `maze_15x25`.
-
 Jautājumi:
 
 1. Kāpēc BFS atrod īsāko ceļu?
@@ -315,10 +321,6 @@ Jautājumi:
 5. Kā tu salīdzinātu BFS ar citu algoritmu pēc laika?
 
 **Tic-Tac-Toe: 0,9**
-
-Atņemts:
-
-- T4 Laiks (−0,1): Lielākais laiks 0,63 s (laika budžets kodā 0,62 s); kritērijs ir zem 0,5 s.
 
 Jautājumi:
 
@@ -340,10 +342,6 @@ Jautājumi:
 
 **IMDB: 0,9**
 
-Atņemts:
-
-- I3 Interaktīvi, 3 kļūdas izskaidrotas (−0,1): Interaktīvi strādā (varbūtība un stiprākie vārdi), bet kļūdu „iemesli” ģenerēti pēc šablona (noliegums, garums, vārdi). Pirmās trīs kļūdas tekstā ir skaidri negatīvas, tātad etiķetes kļūda, bet skaidrojums to neatpazīst. Virsrakstā kļūda: „modelis: pozitīva ar 0.0%”.
-
 Jautājumi:
 
 1. Kas ir NB-LogReg? Kā Naive Bayes attiecības tiek izmantotas loģistiskajā regresijā?
@@ -356,11 +354,6 @@ Jautājumi:
 
 **Labirints: 0,8**
 
-Atņemts:
-
-- L4 Pats atrod kartes (−0,1): Kartes atver ar dialogu vai komandrindā; kursabiedru kartes pats nemeklē. Kursabiedru *risinātāju* ceļi ir ierakstīti kodā, un 2 no 6 (`Nezinams/solve_maze.py`, `Valters K/pacman.py`) `prog` repozitorijā nav.
-- L5 Sava karte (−0,1): Savas kartes faila nav (ir ģenerators un saglabāšana, bet mapē `.txt` nav).
-
 Jautājumi:
 
 1. Kā tavs BFS atjauno ceļu no A līdz B? Kam vajadzīga vārdnīca `parents`?
@@ -370,10 +363,6 @@ Jautājumi:
 5. Kāpēc tavi testi `prog` repozitorijā neiziet?
 
 **Tic-Tac-Toe: 0,9**
-
-Atņemts:
-
-- T4 Laiks (−0,1): Lielākais laiks 0,91 s (laika budžets kodā 0,88 s); kritērijs ir zem 0,5 s.
 
 Jautājumi:
 
@@ -407,10 +396,6 @@ Jautājumi:
 
 **Tic-Tac-Toe: 0,9**
 
-Atņemts:
-
-- T4 Laiks (−0,1): Lielākais laiks 0,85 s (laika budžets kodā 0,84 s); kritērijs ir zem 0,5 s.
-
 Jautājumi:
 
 1. Ko satur `Knight_bot_learning.json` un kā tas ietekmē gājienu?
@@ -431,10 +416,6 @@ Jautājumi:
 
 **IMDB: 0,9**
 
-Atņemts:
-
-- I3 Interaktīvi, 3 kļūdas izskaidrotas (−0,1): `--interactive` strādā, bet visām 3 kļūdām viens un tas pats teikums ar ievietotiem vārdiem („Teksts satur daudz pozitīvi vērtētu leksisku pazīmju (…)”).
-
 Jautājumi:
 
 1. Kā `TfidfVectorizer` pārvērš atsauksmi skaitļos? Kāpēc vektors ir „retināts”?
@@ -443,16 +424,19 @@ Jautājumi:
 4. Kāpēc stop-vārdiem saglabāji noliegumus?
 5. Kāpēc Naive Bayes bija vājāks par loģistisko regresiju? Ko nozīmē „naivais” pieņēmums?
 
+**Ceļa zīmes: 1,0**
+
+Jautājumi:
+
+1. Ko dara konvolūcijas slānis? Ko redzi savās *feature maps*?
+2. Kurā epohā bāzes modelim sākās pārmācīšanās, un pēc kā to redzi līknēs?
+3. Kāpēc ar *accuracy* vien nepietiek? Kura klase tev ir vājākā pēc F1?
+4. Kāpēc modelis kļūdās ar ~100 % pārliecību? Ko tas saka par softmax?
+5. Kāpēc augmentācija validācijā deva tikai +0,01 p. p.? Vai tā tomēr ir vajadzīga?
+
 ### Kristers
 
 **Labirints: 0,6**
-
-Atņemts:
-
-- L1 Kopīgais formāts, atrisina (−0,1): Spēle: kustas spēlētājs, programma pati labirintu neatrisina un ceļu nerāda (BFS tikai ienaidnieku attālumiem).
-- L3 Soļi un laiks (−0,1): Algoritmu vai karšu salīdzinājuma nav.
-- L4 Pats atrod kartes (−0,1): Trīs fiksēti līmeņi (divi faili un ģenerēts).
-- L5 Sava karte (−0,1): Kartes failos aiz labirinta ir zīmēts risinājums un teksts „Shortest path: 42 steps”: tas nav kopīgais formāts.
 
 Jautājumi:
 
@@ -463,10 +447,6 @@ Jautājumi:
 5. Kā `generate_maze` izveido lielo līmeni?
 
 **Tic-Tac-Toe: 0,9**
-
-Atņemts:
-
-- T4 Laiks (−0,1): Lielākais laiks 0,80 s (laika budžets kodā 0,80 s); kritērijs ir zem 0,5 s.
 
 Jautājumi:
 
@@ -494,6 +474,16 @@ Jautājumi:
 3. Kāpēc Naive Bayes bija vājāks par loģistisko regresiju? Ko nozīmē „naivais” pieņēmums?
 4. Izvēlies vienu no 3 kļūdām un paskaidro, kāpēc modelis kļūdījās.
 5. Ko atgriež `predict_proba` un kā no tā iegūst pārliecību?
+
+**Ceļa zīmes: 1,0**
+
+Jautājumi:
+
+1. Ko dara konvolūcijas slānis? Ko redzi savās *feature maps*?
+2. Kurā epohā bāzes modelim sākās pārmācīšanās, un pēc kā to redzi līknēs?
+3. Kāpēc `Roi` izgriešana deva tik lielu pieaugumu?
+4. Kāpēc ar *accuracy* vien nepietiek? Kura klase tev ir vājākā pēc F1?
+5. Kāpēc izvēlējies 4. versiju, nevis 6. ar augmentāciju un klašu svariem?
 
 ### Martins
 
@@ -529,10 +519,6 @@ Jautājumi:
 
 **IMDB: 0,9**
 
-Atņemts:
-
-- I3 Interaktīvi, 3 kļūdas izskaidrotas (−0,1): `--interactive` strādā, bet 3 kļūdām viens un tas pats šablona skaidrojums.
-
 Jautājumi:
 
 1. Paskaidro `experiments.py` ciklu: kā tiek veidoti un salīdzināti eksperimenti?
@@ -541,14 +527,19 @@ Jautājumi:
 4. Pārliecinātākās kļūdas ir ar uzslavām pilnas atsauksmes, kas datos atzīmētas kā negatīvas. Ko tas saka par datiem?
 5. Kāpēc labākais modelis ir ar C=10, nevis C=1?
 
+**Ceļa zīmes: 1,0**
+
+Jautājumi:
+
+1. Ko dara konvolūcijas slānis? Ko redzi savās *feature maps*?
+2. Kāpēc treniņu un validāciju nedrīkst dalīt nejauši pa attēliem?
+3. Kāpēc `Roi` izgriešana deva tik lielu pieaugumu?
+4. Kāpēc ar *accuracy* vien nepietiek? Kura klase tev ir vājākā pēc F1?
+5. Kāpēc Dropout pēc BatchNorm validācijā neko nedeva (98,01 → 97,97 %)?
+
 ### Nikita
 
 **Labirints: 0,8**
-
-Atņemts:
-
-- L4 Pats atrod kartes (−0,1): Atver noklusēto karti vai failu ar dialogu; pats neatrod.
-- L5 Sava karte (−0,1): Mapē `mazes/` ir tikai trīs kopīgo kartu kopijas; redaktors var saglabāt karti, bet savas kartes faila nav.
 
 Jautājumi:
 
@@ -588,15 +579,19 @@ Jautājumi:
 4. Ko pārbauda `test_sentiment.py`?
 5. Kāpēc stop-vārdu izmešana rezultātu pasliktināja?
 
+**Ceļa zīmes: 0,9**
+
+Jautājumi:
+
+1. Ko dara konvolūcijas slānis? Ko redzi savās *feature maps*?
+2. Kāpēc `Roi` izgriešana deva tik lielu pieaugumu?
+3. Kāpēc ar *accuracy* vien nepietiek? Kura klase tev ir vājākā pēc F1?
+4. Kāpēc modelis kļūdās ar ~100 % pārliecību? Ko tas saka par softmax?
+5. Kāpēc „Gājēji” ir vājākā klase (F1 60 %)?
+
 ### Pauls
 
 **Labirints: 0,7**
-
-Atņemts:
-
-- L3 Soļi un laiks (−0,1): Laiku mēra spēlētājiem, nevis algoritmiem; algoritmu vai karšu salīdzinājuma nav.
-- L4 Pats atrod kartes (−0,1): Meklē tikai `maze_*.txt` savā mapē.
-- L5 Sava karte (−0,1): `maze_25x41.txt` ir kopīgās kartes kopija; lielās kartes ģenerē nejauši.
 
 Jautājumi:
 
@@ -628,11 +623,6 @@ Jautājumi:
 
 **IMDB: 0,8**
 
-Atņemts:
-
-- I3 Interaktīvi, 3 kļūdas izskaidrotas (−0,1): Interaktīvi strādā ar pārliecību, bet 3 kļūdas tikai izdrukātas, nav izskaidrotas.
-- I5 Palaižams, bez datiem, atskaite (−0,1): Palaižams (966 s, ļoti lēni), dati nav repozitorijā, bet README ir tikai palaišanas instrukcija: nav rezultātu un secinājumu.
-
 Jautājumi:
 
 1. Kā `TfidfVectorizer` pārvērš atsauksmi skaitļos? Kāpēc vektors ir „retināts”?
@@ -641,15 +631,19 @@ Jautājumi:
 4. Pārliecinātākās kļūdas ir ar uzslavām pilnas atsauksmes, kas datos atzīmētas kā negatīvas. Ko tas saka par datiem?
 5. Ko atgriež `predict_proba` un kā no tā iegūst pārliecību?
 
+**Ceļa zīmes: 0,8**
+
+Jautājumi:
+
+1. Ko dara konvolūcijas slānis? Ko redzi savās *feature maps*?
+2. Kāpēc treniņu un validāciju nedrīkst dalīt nejauši pa attēliem?
+3. Kāpēc ar *accuracy* vien nepietiek? Kura klase tev ir vājākā pēc F1?
+4. Kāpēc augmentācijā nelieto spoguļošanu?
+5. Kāpēc visi trīs eksperimenti deva gandrīz vienu un to pašu (98,9–99,0 %)? Kas bija bāzes modelī?
+
 ### Pēteris
 
 **Labirints: 0,7**
-
-Atņemts:
-
-- L3 Soļi un laiks (−0,1): Salīdzina spēlētāja ceļu ar īsāko, bet ne algoritmus vai kartes; laiks ir spēlētāja laiks.
-- L4 Pats atrod kartes (−0,1): Fiksēta karte vai fails komandrindā.
-- L5 Sava karte (−0,1): Savas kartes faila nav.
 
 Jautājumi:
 
@@ -660,10 +654,6 @@ Jautājumi:
 5. Kā tu salīdzinātu BFS ar A*?
 
 **Tic-Tac-Toe: 0,9**
-
-Atņemts:
-
-- T4 Laiks (−0,1): Lielākais laiks 0,73 s (laika budžets kodā 0,70 s); kritērijs ir zem 0,5 s.
 
 Jautājumi:
 
@@ -684,10 +674,6 @@ Jautājumi:
 
 **IMDB: 0,9**
 
-Atņemts:
-
-- I3 Interaktīvi, 3 kļūdas izskaidrotas (−0,1): `--interactive` strādā; `errors.txt` šablona skaidrojums, README viena kopīga rindkopa par visām trim (etiķešu kļūdas).
-
 Jautājumi:
 
 1. Paskaidro `experiments.py` ciklu: kā tiek veidoti un salīdzināti eksperimenti?
@@ -696,15 +682,19 @@ Jautājumi:
 4. Kā `TfidfVectorizer` pārvērš atsauksmi skaitļos? Kāpēc vektors ir „retināts”?
 5. Kāpēc trigrammas bija sliktākas par bigrammām?
 
+**Ceļa zīmes: 1,0**
+
+Jautājumi:
+
+1. Ko dara konvolūcijas slānis? Ko redzi savās *feature maps*?
+2. Kurā epohā bāzes modelim sākās pārmācīšanās, un pēc kā to redzi līknēs?
+3. Kāpēc ar *accuracy* vien nepietiek? Kura klase tev ir vājākā pēc F1?
+4. Kāpēc modelis kļūdās ar ~100 % pārliecību? Ko tas saka par softmax?
+5. Kāpēc „Galvenais ceļš” tiek jaukts ar „Visu ierobežojumu beigas” (37×)?
+
 ### Sabīne
 
 **Labirints: 0,7**
-
-Atņemts:
-
-- L3 Soļi un laiks (−0,1): Tikai ceļa garums, laiks netiek mērīts, salīdzinājuma nav.
-- L4 Pats atrod kartes (−0,1): Katram failam fiksēta karte un izmērs (15 × 25 kodā).
-- L5 Sava karte (−0,1): Savas kartes nav.
 
 Jautājumi:
 
@@ -737,12 +727,6 @@ Jautājumi:
 ### Valters
 
 **Labirints: 0,7**
-
-Atņemts:
-
-- L3 Soļi un laiks (−0,1): BFS, A*, DFS soļi un apskatītās šūnas, bet algoritma laiks netiek mērīts (laiks ir animācijas laiks).
-- L4 Pats atrod kartes (−0,1): Automātiski ielādē tikai `maze/maze_*.txt`; kursa biedru kartes apakšmapēs neatrod.
-- L5 Sava karte (−0,1): Savas kartes faila nav.
 
 Jautājumi:
 
@@ -782,14 +766,19 @@ Jautājumi:
 4. Izvēlies vienu no 3 kļūdām un paskaidro, kāpēc modelis kļūdījās.
 5. Kāpēc C=30 bija labāks par C=1?
 
+**Ceļa zīmes: 1,0**
+
+Jautājumi:
+
+1. Ko dara konvolūcijas slānis? Ko redzi savās *feature maps*?
+2. Kurā epohā bāzes modelim sākās pārmācīšanās, un pēc kā to redzi līknēs?
+3. Kāpēc ar *accuracy* vien nepietiek? Kura klase tev ir vājākā pēc F1?
+4. Kāpēc 48×48 palīdzēja? Kas notiek ar parametru skaitu un treniņa laiku?
+5. Kāpēc 7. eksperimentu veidoji uz 5., nevis 6. bāzes?
+
 ### Žanete
 
 **Labirints: 0,8**
-
-Atņemts:
-
-- L4 Pats atrod kartes (−0,1): Meklē `.txt` tikai savā mapē (`maze/zanete_zunda/`), kursa biedru kartes neatrod.
-- L5 Sava karte (−0,1): `karte.txt` sākas ar tukšu rindu, tāpēc nav taisnstūris: pati programma to noraida („Kartei jābūt taisnstūrveida!”).
 
 Jautājumi:
 
